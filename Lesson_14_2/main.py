@@ -13,3 +13,4 @@ assert gr.find_student('Jobs2') is None
 gr.delete_student('Taylor')
 print(gr) # Only one student
 print(st2)
+print(st1)
